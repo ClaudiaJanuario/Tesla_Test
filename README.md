@@ -6,6 +6,20 @@
 
 ---
 
+
+
+---
+
+![Screenshot dell app](./img/Screenshot1.PNG)
+![Screenshot dell app](./img/Screenshot2.PNG)
+![Screenshot dell app](./img/Screenshot3.PNG)
+![Screenshot dell app](./img/Screenshot4.PNG)
+![Screenshot dell app](./img/Screenshot5.PNG)
+
+
+🔨
+
+
 🔨
 
 | Nome | Linguaggio | Versione |
